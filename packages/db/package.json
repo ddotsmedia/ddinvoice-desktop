@@ -18,6 +18,6 @@
   "devDependencies": {
     "embedded-postgres": "16.13.0-beta.17",
     "prisma": "6.19.3",
-    "vitest": "5.1.1"
+    "vitest": "5.1.2"
   }
 }

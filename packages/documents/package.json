@@ -11,9 +11,9 @@
   },
   "dependencies": {
     "@ddinvoice/domain": "workspace:*",
-    "@fontsource/noto-naskh-arabic": "5.3.0",
-    "@fontsource/noto-sans": "5.3.0",
-    "@fontsource/noto-sans-arabic": "5.3.0",
+    "@fontsource/noto-naskh-arabic": "5.3.1",
+    "@fontsource/noto-sans": "5.3.1",
+    "@fontsource/noto-sans-arabic": "5.3.1",
     "handlebars": "4.7.10"
   }
 }

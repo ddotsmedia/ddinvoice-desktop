@@ -24,7 +24,7 @@
     "@nestjs/throttler": "6.8.0",
     "argon2": "0.45.2",
     "bonjour-service": "1.4.4",
-    "jose": "6.2.18",
+    "jose": "6.3.0",
     "node-forge": "1.4.4",
     "otplib": "13.6.0",
     "puppeteer-core": "25.19.0",
